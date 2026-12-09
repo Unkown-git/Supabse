@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Roboto+Mono&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <header>
+        <div class="wrap">
+            <a href="#"><img src="img/logo.png" alt="logo"></a>
+            <nav><a class="dd" href="#">Product</a><a class="dd" href="#">Developers</a><a href="#">Beta</a><a
+                    href="#">Pricing</a></nav>
+            <div class="right"><a class="btn sm" href="#">Start your project</a><a href="#">Sign in</a></div>
+        </div>
+    </header>
+
+    <main class="wrap">
+        <section class="hero">
+            <div>
+                <div class="tag"><i><svg viewBox="0 0 16 16" fill="#181818">
+                            <path d="M2 3h12v3H2zM3 7h10l-1 7H4z" />
+                        </svg></i>Storage</div>
+                <h1>Store and serve<br>any type of digital content</h1>
+                <p>An open source Object store service with unlimited scalability, for any file type.</p>
+                <p>With custom policies and permissions that are familiar and easy to implement.</p>
+                <a class="btn" href="#">Start a project</a>
+            </div>
+            <img src="img/hero.png" alt="Storage preview">
+        </section>
+
+        <section class="feats">
+            <div>
+                <div class="ico"><b><img src="img/Vector.svg" alt=""></b><img src="img/x.svg" alt=""><b><img
+                            src="img/key.svg" alt=""></b><img src="img/x.svg" alt=""><b><img src="img/cash.svg"
+                            alt=""></b></div>
+                <h4>Interoperable</h4>
+                <p>Integrates well with the rest of Supabase ecosystem, including Auth and Postgres.</p>
+            </div>
+            <div>
+                <div class="ico"><img src="img/signal.svg" alt=""></div>
+                <h4>Lightning fast</h4>
+                <p>Thin API server layer that leverages Postgres' permissions and performance.</p>
+            </div>
+            <div>
+                <div class="ico"><img src="img/ok.svg" alt=""></div>
+                <h4>Dependable</h4><small>Enterprise-level scalability and durability.</small>
+            </div>
+        </section>
+
+        <section>
+            <h2>Sleek dashboard for managing your media</h2>
+            <p class="sub">A complete Object Explorer so that any of your team can use.</p>
+            <p class="sm">Drag and drop uploading, moving objects, and multiple object selection. As easy as working on
+                your
+                desktop.</p>
+            <div class="dash">
+                <div>
+                    <div class="tabs" id="t1"><button class="on">File previews</button><button>Column
+                            view</button><button>List
+                            view</button><button>Multi select actions</button><button>Path navigator</button></div>
+                    <img src="img/dash.png" alt="Dashboard" style="margin-top:20px">
+                </div>
+                <div class="side">
+                    <h3 id="t1h">File previews</h3>
+                    <p id="t1p">Preview any media type, including video and audio.</p>
+                    <h3>Check out our example app</h3>
+                    <div class="ex">
+                        <h5>Profile management example</h5>
+                        <p>Update a user account with public profile information, including uploading a profile image.
+                        </p><span class="sm">Created by: &nbsp;supabase</span>
+                    </div>
+                    <div style="padding:20px;border-bottom:1px solid var(--line)"><span
+                            class="sm">nextjs-ts-user-management</span><br><a class="deploy"
+                            href="#"><span>▲</span><span>Deploy</span></a></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="split">
+            <div class="l">
+                <h2>Simple and convenient APIs</h2>
+                <p class="sub sm" style="font-size:14px">Built from the ground-up for interoperable authentication.</p>
+                <p>Fast and easy to implement using our powerful library clients. Asset optimization and image
+                    transformation
+                    coming soon!</p>
+                <div class="mini">
+                    <div>
+                        <h6>CDN integration</h6>
+                        <p>Serve from the edge to reduce latency.</p><span class="chip">Coming soon</span>
+                    </div>
+                    <div>
+                        <h6 style="font-size:14px">Auto transformation &amp; optimisation</h6>
+                        <p>Resize and compress your media before you serve it.</p><span class="chip">Coming soon</span>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <div class="tabs" id="t2">
+                    <button class="on">Upload a file</button>
+                    <button>Download a file</button>
+                    <button>List files</button>
+                    <button>Move and rename files</button>
+                    <button>Delete files</button></div>
+                <div class="code">
+                    <div class="ln" id="ln2"></div><button class="copy" data-for="c2">Copy</button>
+                    <pre id="c2"><p>// Upload an image to the "avatars" bucket <br> const spaceCat = event.target.files[0] <br> const { data, error } = awaitsupabase <br> .storage <br> .from('avatars') <br> .upload('space-cat.png', spaceCat)</p></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="split" style="padding-top:60px">
+            <div class="l">
+                <h2>Integrates natively with Supabase Auth</h2>
+                <p class="sm" style="margin-top:50px">Using Postgres Row Level Security to create Object access rules.
+                </p>
+                <p>Storage Authorization is built around Postgres so that you can use any combination of SQL, Postgres
+                    functions, and even your own metadata to write policies.</p>
+                <a class="doc" href="#">↗ <span>Expore documentation</span></a>
+            </div>
+            <div>
+                <div class="tabs" id="t3"><button class="on">Public access to a bucket</button><button>Public access to
+                        a
+                        folder</button><button>Authenticated access to a bucket</button></div>
+                <div class="code">
+                    <div class="ln" id="ln3"></div><button class="copy" data-for="c3">Copy</button>
+                    <pre id="c3" style="min-height:130px"><p>create policy "Public Access" <br> on storage.objects for all <br> using ( bucket_id = 'avatars' );</p></pre>
+                    <div class="note">
+                        <h5 id="n3h">Allow public CRUD access to a buckety</h5>
+                        <p id="n3p">This will allow any user access to the bucket named 'avatars'</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <section class="cta">
+        <h2><span>Build in a weekend,</span> scale to millions</h2><a class="btn" href="#">Start your project</a>
+    </section>
+
+    <footer>
+        <div class="wrap">
+            <div class="fg">
+                <div><img src="img/logo-f.png" alt="logo" style="height:32px">
+                    <div class="soc"><span></span><span></span></div>
+                </div>
+                <div>
+                    <h6>Product</h6><a href="#">Database</a><a href="#">Authentication</a><a href="#">Storage</a><a
+                        href="#"><small style="color:#fff">Functions</small><small>Coming soon</small></a><a
+                        href="#">Pricing</a>
+                </div>
+                <div>
+                    <h6>Resources</h6><a href="#">Support</a><a href="#">Case Studies</a><a href="#">System Status</a><a
+                        href="#">Terms of service</a>
+                </div>
+                <div>
+                    <h6>Developers</h6><a href="#">Documentation</a><a href="#">API Reference</a><a href="#">Guides</a>
+                </div>
+                <div>
+                    <h6>Company</h6><a href="#">Blog</a><a href="#">Open Source</a><a href="#">Humans.txt</a><a
+                        href="#">Lawyers.txt</a>
+                </div>
+            </div>
+            <div class="copy-r">
+                <span>© Supabase Inc</span>
+
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS -->
+     <script src="script.js"></script>
+
+</body>
+
+</html>

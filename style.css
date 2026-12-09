@@ -1,0 +1,474 @@
+ :root {
+   --bg: #181818;
+   --bg2: #1f1f1f;
+   --bg3: #2a2a2a;
+   --fg: #fff;
+   --mut: #8f8f8f;
+   --line: #2e2e2e;
+   --green: #24b47e;
+   --blue: #3b9eff
+ }
+
+ * {
+   box-sizing: border-box;
+   margin: 0
+ }
+
+ body {
+   background: var(--bg);
+   color: var(--fg);
+   font-family: Roboto, system-ui, sans-serif;
+   font-weight: 300;
+   line-height: 1.5
+ }
+
+ a {
+   color: inherit;
+   text-decoration: none
+ }
+
+ .wrap {
+   max-width: 1200px;
+   margin: 0 auto;
+   padding: 0 20px
+ }
+
+ .btn {
+   display: inline-block;
+   background: var(--green);
+   color: #fff;
+   border-radius: 4px;
+   padding: 10px 22px;
+   font-size: 14px;
+   font-weight: 400
+ }
+
+ .btn.sm {
+   padding: 6px 16px;
+   font-size: 12px;
+   font-weight: 500
+ }
+
+ header {
+   height: 62px;
+   border-bottom: 2px dashed #fff;
+   padding-bottom: 120px;
+ }
+
+ header .wrap {
+   display: flex;
+   align-items: center;
+   height: 62px;
+   gap: 40px
+ }
+
+ header img {
+   height: 24px
+ }
+
+ nav {
+   display: flex;
+   gap: 32px;
+   font-size: 14px;
+   font-weight: 400;
+   flex: 1
+ }
+
+ nav a:after {
+   content: "";
+ }
+
+ nav .dd:after {
+   content: "⌄";
+   margin-left: 8px;
+   font-size: 12px
+ }
+
+ .right {
+   display: flex;
+   align-items: center;
+   gap: 20px;
+   font-size: 14px;
+   font-weight: 500
+ }
+
+ .hero {
+   display: grid;
+   grid-template-columns: 1.1fr .9fr;
+   gap: 30px;
+   align-items: center;
+   padding: 100px 0 60px
+ }
+
+ .tag {
+   display: flex;
+   align-items: center;
+   gap: 12px;
+   font-size: 18px;
+   font-weight: 400
+ }
+
+ .tag i {
+   width: 32px;
+   height: 32px;
+   background: #fff;
+   border-radius: 6px;
+   display: grid;
+   place-items: center
+ }
+
+ .tag svg {
+   width: 16px
+ }
+
+ h1 {
+   font-size: 44px;
+   white-space: nowrap;
+   line-height: 1.3;
+   font-weight: 500;
+   margin: 22px 0 64px
+ }
+
+ .hero p {
+   max-width: 420px;
+   position: relative;
+   font-size: 14px;
+   line-height: 2;
+   margin-bottom: 16px;
+   font-weight: 400
+ }
+
+ .hero .btn {
+   margin: 50px 0 0 46px
+ }
+
+ .hero img {
+   width: 100%;
+   display: block
+ }
+
+ .feats {
+   display: grid;
+   grid-template-columns: repeat(3, 1fr);
+   gap: 40px;
+   padding: 60px 0 120px
+ }
+
+ .feats h4 {
+   font-size: 18px;
+   font-weight: 300;
+   margin: 16px 0
+ }
+
+ .feats p {
+   font-size: 18px;
+   line-height: 1.6;
+   max-width: 300px
+ }
+
+ .feats small {
+   font-size: 14px;
+   font-weight: 400
+ }
+
+ .ico {
+   display: flex;
+   gap: 10px;
+   align-items: center;
+   color: #aaa
+ }
+
+ .ico b {
+   width: 32px;
+   height: 32px;
+   background: #fff;
+   border-radius: 6px
+ }
+
+ h2 {
+   font-size: 44px;
+   font-weight: 300;
+   line-height: 1.3
+ }
+
+ .sub {
+   font-size: 18px;
+   margin: 24px 0 18px
+ }
+
+ .sm {
+   font-size: 14px;
+   font-weight: 400
+ }
+
+ .tabs {
+   display: flex;
+   gap: 6px;
+   flex-wrap: wrap
+ }
+
+ .tabs button {
+   background: none;
+   border: 0;
+   color: var(--mut);
+   font: 400 13px Roboto;
+   padding: 9px 14px;
+   border-radius: 4px;
+   cursor: pointer
+ }
+
+ .tabs button.on {
+   background: var(--bg3);
+   color: #fff
+ }
+
+ .dash {
+   display: grid;
+   grid-template-columns: 1.1fr .8fr;
+   gap: 60px;
+   margin-top: 50px
+ }
+
+ .dash img {
+   width: 100%;
+   display: block
+ }
+
+ .side h3 {
+   font-size: 18px;
+   font-weight: 300;
+   margin: 0 0 22px
+ }
+
+ .side p {
+   font-size: 16px;
+   margin-bottom: 48px;
+   font-weight: 300;
+   max-width: 320px
+ }
+
+ .ex {
+   background: var(--bg2);
+   padding: 20px;
+   border-bottom: 1px solid var(--line)
+ }
+
+ .ex h5 {
+   font-size: 16px;
+   font-weight: 400;
+   margin-bottom: 12px
+ }
+
+ .ex p {
+   font-size: 13px;
+   margin: 0 0 20px;
+   max-width: none
+ }
+
+ .deploy {
+   display: inline-flex;
+   background: #0070f3;
+   border-radius: 4px;
+   font: 500 13px Roboto;
+   overflow: hidden;
+   margin-top: 16px
+ }
+
+ .deploy span {
+   padding: 8px 12px
+ }
+
+ .deploy span:first-child {
+   background: #0a5fd0
+ }
+
+ .split {
+   display: grid;
+   grid-template-columns: 1fr 1.5fr;
+   gap: 70px;
+   padding: 130px 0 40px
+ }
+
+ .split h2 {
+   font-size: 36px
+ }
+
+ .split .l p {
+   font-size: 14px;
+   margin: 18px 0;
+   max-width: 420px
+ }
+
+ .mini {
+   display: flex;
+   gap: 50px;
+   margin-top: 70px
+ }
+
+ .mini h6 {
+   font-size: 18px;
+   font-weight: 300;
+   margin: 12px 0
+ }
+
+ .mini p {
+   font-size: 14px;
+   margin: 0 0 12px
+ }
+
+ .chip {
+   background: #1b2a3f;
+   color: var(--blue);
+   font-size: 12px;
+   padding: 2px 10px;
+   border-radius: 12px
+ }
+
+ .code {
+   border: 1px solid var(--line);
+   border-radius: 6px;
+   margin-top: 20px;
+   position: relative;
+   font: 12px/22px "Roboto Mono", monospace;
+   background: var(--bg)
+ }
+
+ .code pre {
+   padding: 10px 20px 10px 62px;
+   min-height: 300px;
+   white-space: pre-wrap;
+   position: relative;
+   font: inherit
+ }
+
+ .code .ln {
+   position: absolute;
+   left: 0;
+   top: 0;
+   bottom: 0;
+   width: 48px;
+   background: var(--bg2);
+   padding: 10px 0;
+   text-align: center;
+   color: #666
+ }
+
+ .copy {
+   position: absolute;
+   right: 8px;
+   top: 8px;
+   border: 1px solid #444;
+   background: none;
+   color: #fff;
+   border-radius: 4px;
+   padding: 6px 16px;
+   font: 400 12px Roboto;
+   cursor: pointer
+ }
+
+ .k {
+   color: #6aa0ff
+ }
+
+ .s {
+   color: #4ec9a0
+ }
+
+ .c {
+   color: #888
+ }
+
+ .note {
+   font-family: Roboto, sans-serif;
+   padding: 20px 34px 50px 62px;
+   border-top: 1px solid var(--line)
+ }
+
+ .note h5 {
+   font-size: 18px;
+   font-weight: 400;
+   margin: 14px 0 18px
+ }
+
+ .note p {
+   color: var(--mut);
+   font-size: 14px
+ }
+
+ .doc {
+   display: inline-flex;
+   gap: 30px;
+   background: var(--bg3);
+   padding: 8px 40px 8px 16px;
+   border-radius: 4px;
+   font-size: 14px;
+   font-weight: 400;
+   margin-top: 12px
+ }
+
+ .cta {
+   text-align: center;
+   padding: 150px 0 100px;
+   border-bottom: 2px solid #fff
+ }
+
+ .cta h2 {
+   font-size: 36px;
+   color: #fff
+ }
+
+ .cta h2 span {
+   color: #aaa
+ }
+
+ .cta .btn {
+   margin-top: 48px
+ }
+
+ footer {
+   padding: 90px 0 60px
+ }
+
+ .fg {
+   display: grid;
+   grid-template-columns: 1.4fr repeat(4, 1fr);
+   gap: 20px
+ }
+
+ .fg h6 {
+   font: 400 14px Roboto;
+   color: var(--mut);
+   margin-bottom: 28px
+ }
+
+ .fg a {
+   display: block;
+   font-size: 14px;
+   font-weight: 400;
+   margin-bottom: 16px
+ }
+
+ .fg a small {
+   display: block;
+   color: #aaa;
+   font-weight: 300
+ }
+
+ .soc {
+   display: flex;
+   gap: 30px;
+   margin-top: 30px;
+   color: #aaa
+ }
+
+ .copy-r {
+   display: flex;
+   justify-content: space-between;
+   border-top: 1px solid var(--line);
+   margin-top: 120px;
+   padding-top: 30px;
+   color: var(--mut);
+   font-size: 14px
+ }
+
+  
